@@ -23,6 +23,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.26",
+          "buildVersion": "27",
+          "date": "2026-12-30",
+          "localizedDescription": "1.0.26：gesture 四种手势改为在主线程调用（pinch / two_finger_tap 不再报 Must be called on the main thread）；chat_anchors 改为逐元素按类型判定：跳过图标与窗口根节点（主屏的文件图标不再误判成文件卡），拉丁词按整词匹配（file 不再命中 profile），file_card 要求真是控件，新增 file_card_text 区分「只在文字里提到文件」，新增 mic 反映输入框空闲态，每条判定带 evidence，全 false 时回传页面行便于核对；前台 bundle 先问最近触碰的 App 再信 SpringBoard，不再一律报 com.apple.springboard。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.26_build27.ipa",
+          "size": 9284119,
+          "minOSVersion": "16.0",
+          "sha256": "38a1835f3877710b969fc991d5b2ca5835bfcf67f17084f84f35b3fff8ce7ee3"
+        },
+        {
           "version": "1.0.25",
           "buildVersion": "26",
           "date": "2026-12-30",
@@ -39,16 +49,6 @@
           "size": 9284282,
           "minOSVersion": "16.0",
           "sha256": "55b8261d1f276222f3fe3a53f6c8890c8459cc55c787c18693d5fa28bd58de61"
-        },
-        {
-          "version": "1.0.23",
-          "buildVersion": "24",
-          "date": "2026-12-30",
-          "localizedDescription": "修 status 返回 -32603：前台时 backgroundTimeRemaining 是极大值，乘 10 溢出成 inf，JSON 编码整包失败；现在按 -1（不受限）上报。编码失败也不再只回 \"Internal error\"，会带上真实原因。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.23_build24.ipa",
-          "size": 9283590,
-          "minOSVersion": "16.0",
-          "sha256": "59827f865f4772342371bd59bcf5ca1e7ec34bc4f3dbc77256688a137254a020"
         }
       ],
       "appPermissions": {
@@ -67,6 +67,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.26",
+          "buildVersion": "27",
+          "date": "2026-12-30",
+          "localizedDescription": "1.0.26：gesture 四种手势改为在主线程调用（pinch / two_finger_tap 不再报 Must be called on the main thread）；chat_anchors 改为逐元素按类型判定：跳过图标与窗口根节点（主屏的文件图标不再误判成文件卡），拉丁词按整词匹配（file 不再命中 profile），file_card 要求真是控件，新增 file_card_text 区分「只在文字里提到文件」，新增 mic 反映输入框空闲态，每条判定带 evidence，全 false 时回传页面行便于核对；前台 bundle 先问最近触碰的 App 再信 SpringBoard，不再一律报 com.apple.springboard。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.26_build27.ipa",
+          "size": 2032936,
+          "minOSVersion": "16.0",
+          "sha256": "9d5965adbfbdb2a3eac6c125ba037c48d9d172e46aaf7e2150b0a87df69d4533"
+        },
+        {
           "version": "1.0.25",
           "buildVersion": "26",
           "date": "2026-12-30",
@@ -83,16 +93,6 @@
           "size": 2015838,
           "minOSVersion": "13.0",
           "sha256": "bf7a1e51558fd2ec09bb054306278f69f495ef38599b4d62b84a23bc3250ec92"
-        },
-        {
-          "version": "1.0.23",
-          "buildVersion": "24",
-          "date": "2026-12-30",
-          "localizedDescription": "修 /schema 缺少 config.get、config.set、status、flow.run 四个方法（含参数说明），方法表从 37 条补到 41 条；status 不再因 inf 编码失败。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.23_build24.ipa",
-          "size": 1981931,
-          "minOSVersion": "13.0",
-          "sha256": "033460455bd503e11b2f37c5ef63c689a6881f19a07f94c89f44a77ae8491cde"
         }
       ],
       "appPermissions": {
@@ -111,6 +111,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.26",
+          "buildVersion": "27",
+          "date": "2026-12-30",
+          "localizedDescription": "1.0.26：本轮未改逻辑。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.26_build27.ipa",
+          "size": 103124,
+          "minOSVersion": "16.0",
+          "sha256": "fa3857b134e92068667d30976eab574c41f54a2f28bc5b616b8281a31a3fff95"
+        },
+        {
           "version": "1.0.25",
           "buildVersion": "26",
           "date": "2026-12-30",
@@ -127,16 +137,6 @@
           "size": 103121,
           "minOSVersion": "16.0",
           "sha256": "7250304ff190afacf4c42094948a6da0d9e7018be694479ade2aea4f582c47eb"
-        },
-        {
-          "version": "1.0.23",
-          "buildVersion": "24",
-          "date": "2026-12-30",
-          "localizedDescription": "随 1.0.23(24) 同版本出包，功能无变化。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.23_build24.ipa",
-          "size": 103126,
-          "minOSVersion": "16.0",
-          "sha256": "4df5297ce41a016c0c8023fbac64871c0982525f3d5804adb63ac566f0fbdbe5"
         }
       ],
       "appPermissions": {
