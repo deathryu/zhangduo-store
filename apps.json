@@ -23,6 +23,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.28",
+          "buildVersion": "29",
+          "date": "2026-12-30",
+          "localizedDescription": "1.0.28：修 chat_anchors 在 Marvis 聊天页 mic / send 一直 false 的问题。旧版把树里最大的 bottom（滚动内容坐标，能到 8000~10000）当成屏幕底，截出的 band 自然落在输入行外面。现在屏幕高度改用 app.frame 的真实 pointSize（含 320x480 兼容尺寸兜底），所有证据先过 onScreen 过滤，排除滚动内容坐标和键盘坐标系里的节点；输入行改为按「最低的可见文本输入框」定位，band 取输入框上下 -52 / +60pt，键盘收起（输入框 y≈805）和弹起（y≈398）都能覆盖到，band 结束在输入行下 60pt 以排除键盘自带的 send 键；找不到输入框时才回退屏幕底部 band。返回新增 screen_h / band_top / band_bottom / band_anchor / input_row（底部输入行控件真实的 type、label、id、at、size），键盘工具栏「收起键盘」这类键盘坐标控件不再可能成为证据。主屏仍全 false，page_signature / page_diff / chat_anchors 的 700ms 共用读缓存不变。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.28_build29.ipa",
+          "size": 9285284,
+          "minOSVersion": "16.0",
+          "sha256": "e074b12c7868399d8b834ff8cafa2da5a216ebeabcfca7c11ed58b066d118dde"
+        },
+        {
           "version": "1.0.27",
           "buildVersion": "28",
           "date": "2026-12-30",
@@ -41,15 +51,6 @@
           "size": 9284119,
           "minOSVersion": "16.0",
           "sha256": "38a1835f3877710b969fc991d5b2ca5835bfcf67f17084f84f35b3fff8ce7ee3"
-        },
-        {
-          "version": "1.0.25",
-          "buildVersion": "26",
-          "date": "2026-12-30",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.25_build26.ipa",
-          "size": 9284279,
-          "minOSVersion": "16.0",
-          "sha256": "0fdeaf6cd30c44757527e091556639f049366426d3372fdb10ab80498e88d714"
         }
       ],
       "appPermissions": {
@@ -67,6 +68,16 @@
       "tintColor": "#12808C",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.28",
+          "buildVersion": "29",
+          "date": "2026-12-30",
+          "localizedDescription": "1.0.28：修 chat_anchors 在 Marvis 聊天页 mic / send 一直 false 的问题。旧版把树里最大的 bottom（滚动内容坐标，能到 8000~10000）当成屏幕底，截出的 band 自然落在输入行外面。现在屏幕高度改用 app.frame 的真实 pointSize（含 320x480 兼容尺寸兜底），所有证据先过 onScreen 过滤，排除滚动内容坐标和键盘坐标系里的节点；输入行改为按「最低的可见文本输入框」定位，band 取输入框上下 -52 / +60pt，键盘收起（输入框 y≈805）和弹起（y≈398）都能覆盖到，band 结束在输入行下 60pt 以排除键盘自带的 send 键；找不到输入框时才回退屏幕底部 band。返回新增 screen_h / band_top / band_bottom / band_anchor / input_row（底部输入行控件真实的 type、label、id、at、size），键盘工具栏「收起键盘」这类键盘坐标控件不再可能成为证据。主屏仍全 false，page_signature / page_diff / chat_anchors 的 700ms 共用读缓存不变。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.28_build29.ipa",
+          "size": 2047130,
+          "minOSVersion": "16.0",
+          "sha256": "6cd18cbe76093602c87ce4120c5b27f5d5ab41d96d43ad8afc34ffb8c9c49d93"
+        },
         {
           "version": "1.0.27",
           "buildVersion": "28",
@@ -86,15 +97,6 @@
           "size": 2032936,
           "minOSVersion": "16.0",
           "sha256": "9d5965adbfbdb2a3eac6c125ba037c48d9d172e46aaf7e2150b0a87df69d4533"
-        },
-        {
-          "version": "1.0.25",
-          "buildVersion": "26",
-          "date": "2026-12-30",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.25_build26.ipa",
-          "size": 2017978,
-          "minOSVersion": "16.0",
-          "sha256": "678aec5d715f03f738a8386c73488523d6e2f32ae9c1fc39f062f76b00ccf854"
         }
       ],
       "appPermissions": {
@@ -112,6 +114,16 @@
       "tintColor": "#12808C",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.28",
+          "buildVersion": "29",
+          "date": "2026-12-30",
+          "localizedDescription": "1.0.28：本轮未改逻辑。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.28_build29.ipa",
+          "size": 103124,
+          "minOSVersion": "16.0",
+          "sha256": "e7bdfe5be237f3bd83a2d28f86dcab026f205b43f35068dd37296c731d247461"
+        },
         {
           "version": "1.0.27",
           "buildVersion": "28",
@@ -131,15 +143,6 @@
           "size": 103124,
           "minOSVersion": "16.0",
           "sha256": "fa3857b134e92068667d30976eab574c41f54a2f28bc5b616b8281a31a3fff95"
-        },
-        {
-          "version": "1.0.25",
-          "buildVersion": "26",
-          "date": "2026-12-30",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.25_build26.ipa",
-          "size": 103122,
-          "minOSVersion": "16.0",
-          "sha256": "497bdfa175c3f6565f8b78d38422e9a1ee1db9e8baeb6f4f39b7c9e37fbe703c"
         }
       ],
       "appPermissions": {
