@@ -23,6 +23,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.27",
+          "buildVersion": "28",
+          "date": "2026-12-30",
+          "localizedDescription": "1.0.27：chat_anchors 的输入行锚点（send / mic）只从底部区域（band，默认 160pt）的控件里取，聊天正文（TextView）不再能当证据，所以对话里写着「mic」「send」「文件卡」也不会自己把自己判成 true；任何单个元素的标签超过 40 字一律不算证据（聊天气泡会把整段话当成一个 label）；page_signature / page_diff / chat_anchors 在一轮内共用一次快照（700ms 内、同 bundle、同节点上限），长聊天页从三次 1.7~1.9s 的取树压成一次，任何动作都会先清缓存，点完之后的 page_diff 仍是实时读取；page_diff 新增 fresh 参数并回 cached；响应带 snapshot_ms / walk_ms / cached。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.27_build28.ipa",
+          "size": 9285567,
+          "minOSVersion": "16.0",
+          "sha256": "05914449e0029ddae1d6318978a1cc2dcb91187adf4b5519fda73d4f18baeb7c"
+        },
+        {
           "version": "1.0.26",
           "buildVersion": "27",
           "date": "2026-12-30",
@@ -40,15 +50,6 @@
           "size": 9284279,
           "minOSVersion": "16.0",
           "sha256": "0fdeaf6cd30c44757527e091556639f049366426d3372fdb10ab80498e88d714"
-        },
-        {
-          "version": "1.0.24",
-          "buildVersion": "25",
-          "date": "2026-12-30",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.24_build25.ipa",
-          "size": 9284282,
-          "minOSVersion": "16.0",
-          "sha256": "55b8261d1f276222f3fe3a53f6c8890c8459cc55c787c18693d5fa28bd58de61"
         }
       ],
       "appPermissions": {
@@ -67,6 +68,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.27",
+          "buildVersion": "28",
+          "date": "2026-12-30",
+          "localizedDescription": "1.0.27：chat_anchors 的输入行锚点（send / mic）只从底部区域（band，默认 160pt）的控件里取，聊天正文（TextView）不再能当证据，所以对话里写着「mic」「send」「文件卡」也不会自己把自己判成 true；任何单个元素的标签超过 40 字一律不算证据（聊天气泡会把整段话当成一个 label）；page_signature / page_diff / chat_anchors 在一轮内共用一次快照（700ms 内、同 bundle、同节点上限），长聊天页从三次 1.7~1.9s 的取树压成一次，任何动作都会先清缓存，点完之后的 page_diff 仍是实时读取；page_diff 新增 fresh 参数并回 cached；响应带 snapshot_ms / walk_ms / cached。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.27_build28.ipa",
+          "size": 2043218,
+          "minOSVersion": "16.0",
+          "sha256": "554e0e73a2e1944ad89d2e9952d4a607975c14bd18fec88936a558456dbc9e8e"
+        },
+        {
           "version": "1.0.26",
           "buildVersion": "27",
           "date": "2026-12-30",
@@ -84,15 +95,6 @@
           "size": 2017978,
           "minOSVersion": "16.0",
           "sha256": "678aec5d715f03f738a8386c73488523d6e2f32ae9c1fc39f062f76b00ccf854"
-        },
-        {
-          "version": "1.0.24",
-          "buildVersion": "25",
-          "date": "2026-12-30",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.24_build25.ipa",
-          "size": 2015838,
-          "minOSVersion": "13.0",
-          "sha256": "bf7a1e51558fd2ec09bb054306278f69f495ef38599b4d62b84a23bc3250ec92"
         }
       ],
       "appPermissions": {
@@ -111,6 +113,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.27",
+          "buildVersion": "28",
+          "date": "2026-12-30",
+          "localizedDescription": "1.0.27：本轮未改逻辑。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.27_build28.ipa",
+          "size": 103124,
+          "minOSVersion": "16.0",
+          "sha256": "61cf31e8a138bfa496f513f45ca2305a9c62fc2b03bbca54bec95005cbef777f"
+        },
+        {
           "version": "1.0.26",
           "buildVersion": "27",
           "date": "2026-12-30",
@@ -128,15 +140,6 @@
           "size": 103122,
           "minOSVersion": "16.0",
           "sha256": "497bdfa175c3f6565f8b78d38422e9a1ee1db9e8baeb6f4f39b7c9e37fbe703c"
-        },
-        {
-          "version": "1.0.24",
-          "buildVersion": "25",
-          "date": "2026-12-30",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.24_build25.ipa",
-          "size": 103121,
-          "minOSVersion": "16.0",
-          "sha256": "7250304ff190afacf4c42094948a6da0d9e7018be694479ade2aea4f582c47eb"
         }
       ],
       "appPermissions": {
