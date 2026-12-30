@@ -1,0 +1,94 @@
+{
+  "name": "掌舵源",
+  "identifier": "com.deathryu.zhangduo.source",
+  "subtitle": "掌舵 · Runner · 亮度探针 自建更新源",
+  "description": "deathryu 自用的掌舵（Zhangduo）iOS 控制台，及其配套 UITest Runner 与亮度探针的更新源。仅含未签名 IPA，安装需用自己的 Apple ID 签名。源码仓库保持私有，本仓只放分发产物。",
+  "iconURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/icons/zhangduo_512.png",
+  "headerURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/icons/zhangduo_512.png",
+  "website": "https://github.com/deathryu/zhangduo-store",
+  "tintColor": "#12808C",
+  "sourceURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/apps.json",
+  "featuredApps": [
+    "com.deathryu.zhangduo"
+  ],
+  "apps": [
+    {
+      "name": "掌舵",
+      "bundleIdentifier": "com.deathryu.zhangduo",
+      "developerName": "deathryu",
+      "subtitle": "iOS 控制台主程序",
+      "localizedDescription": "掌舵主程序。提供屏幕亮度读写与守护、常亮开关（持久化，重启自动恢复）、无障碍读屏 page_source、事件注入、剪贴板、App 内自绘遮罩、审计日志与档案查询等能力。1.0.22 起支持 config.get / config.set / status / flow.run 四个 Runner 侧接口，回主屏带可配置重试与分类失败信息。",
+      "iconURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/icons/zhangduo_512.png",
+      "tintColor": "#12808C",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.22",
+          "buildVersion": "23",
+          "date": "2026-12-30",
+          "localizedDescription": "首次纳入自建源。常亮开关改为持久化并在启动时恢复，一键流程结束后按原状还原不再复位；新增 brightness_guard 亮度下限钳制、home_confirm_retry 回主屏重试与分类失败日志；Runner 改名「掌舵 Runner」并重做 17 个尺寸图标。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.22_build23.ipa",
+          "size": 9278937,
+          "minOSVersion": "16.0",
+          "sha256": "6263d59b6b533ee8051941ba773d06ff77e6f66f108032707413b37a3d1da544"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "掌舵 Runner",
+      "bundleIdentifier": "com.deathryu.zhangduo.uitests.xctrunner",
+      "developerName": "deathryu",
+      "subtitle": "XCUITest 执行器（8210）",
+      "localizedDescription": "掌舵配套的 XCTest Runner，监听 8210/8201 提供动作执行接口。1.0.22 起新增 config.get、config.set、status、flow.run，支持动态参数透传与批量流程执行；回主屏增加可配置重试轮数与间隔，失败原因分三类并带 frontmost_pid / springboard_pid。显示名改为「掌舵 Runner」。",
+      "iconURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/icons/zhangduo_512.png",
+      "tintColor": "#12808C",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.22",
+          "buildVersion": "23",
+          "date": "2026-12-30",
+          "localizedDescription": "新增 config.get / config.set / status / flow.run；回主屏重试与分类日志；显示名与图标更新为「掌舵 Runner」。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.22_build23.ipa",
+          "size": 1979501,
+          "minOSVersion": "13.0",
+          "sha256": "cb9605f1e5801cf056e9ef2d25f48590960fa6bfebab47ebcafed300a57fd22d"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "BrightnessProbe",
+      "bundleIdentifier": "com.deathryu.zhangduo.probe",
+      "developerName": "deathryu",
+      "subtitle": "亮度读写验证探针",
+      "localizedDescription": "用于验证 UIScreen 亮度读写、软件调光与常亮状态是否按预期生效的极简探针。1.0.22(23) 未改逻辑，随主包同版本号出包，保证三包版本一致。",
+      "iconURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/icons/zhangduo_512.png",
+      "tintColor": "#12808C",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.22",
+          "buildVersion": "23",
+          "date": "2026-12-30",
+          "localizedDescription": "随 1.0.22(23) 同版本出包，功能无变化。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.22_build23.ipa",
+          "size": 103125,
+          "minOSVersion": "16.0",
+          "sha256": "6f1be715a4abdd17d6952e2bdc68c933ec66e2fdf636bbb65473e4f78449a926"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ]
+}
