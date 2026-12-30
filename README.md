@@ -34,11 +34,21 @@ https://cdn.jsdelivr.net/gh/deathryu/zhangduo-store@main/apps.json
 
 | App | Bundle ID | 版本 |
 | --- | --- | --- |
-| 掌舵 | com.deathryu.zhangduo | 1.0.24 (25) |
-| 掌舵 Runner | com.deathryu.zhangduo.uitests.xctrunner | 1.0.24 (25) |
-| BrightnessProbe | com.deathryu.zhangduo.probe | 1.0.24 (25) |
+| 掌舵 | com.deathryu.zhangduo | 1.0.25 (26) |
+| 掌舵 Runner | com.deathryu.zhangduo.uitests.xctrunner | 1.0.25 (26) |
+| BrightnessProbe | com.deathryu.zhangduo.probe | 1.0.25 (26) |
 
 IPA 需用自己的 Apple ID 签名安装，免费账号每 7 天续期一次。
+
+## LiveContainer 安装注意
+
+若 LiveContainer 的 Settings 里开了「不签名新 APP」（Don't sign new apps），
+直接从本源安装后首次打开会报 `code signature invalid (errno=85)`。两种处理任选一种：
+
+- 装完在 LiveContainer 里长按该 App ￫ Settings ￫ 强制重新签名（Force Re-sign），再打开；
+- 或者先关掉「不签名新 APP」，再从源安装或用文件卡导入。
+
+掌舵、Runner、BrightnessProbe 三个包都一样处理。
 
 ## 手动下载
 
