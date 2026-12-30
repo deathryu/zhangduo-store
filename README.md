@@ -34,9 +34,9 @@ https://cdn.jsdelivr.net/gh/deathryu/zhangduo-store@main/apps.json
 
 | App | Bundle ID | 版本 |
 | --- | --- | --- |
-| 掌舵 | com.deathryu.zhangduo | 1.0.28 (29) |
-| 掌舵 Runner | com.deathryu.zhangduo.uitests.xctrunner | 1.0.28 (29) |
-| BrightnessProbe | com.deathryu.zhangduo.probe | 1.0.28 (29) |
+| 掌舵 | com.deathryu.zhangduo | 1.0.29 (30) |
+| 掌舵 Runner | com.deathryu.zhangduo.uitests.xctrunner | 1.0.29 (30) |
+| BrightnessProbe | com.deathryu.zhangduo.probe | 1.0.29 (30) |
 
 IPA 需用自己的 Apple ID 签名安装，免费账号每 7 天续期一次。
 

@@ -23,6 +23,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.29",
+          "buildVersion": "30",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.29：品牌残留清理。服务就绪/失败/停止通知、本地网络权限提示、配对提示、设置页文案、远程网页标题、/skill 手册标题与日志表头里上游的旧名字，中文统一为「掌舵」，其它语言为 Zhangduo；Runner 的本地网络权限说明原来还是 XCTest 模板的英文占位（XCTest 会忽略 ui-testing target 的 INFOPLIST_KEY_），现在由打包步骤写成中文；主 App 的本地网络说明也改成中文。界面类功能未改动，1.0.28 的 chat_anchors 输入行定位与页面读缓存保持不变。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.29_build30.ipa",
+          "size": 9286560,
+          "minOSVersion": "16.0",
+          "sha256": "6e9d4b015a21c71bca6878237f6f139f5b40a1a5819b8de9aafd3203c0d4b9dd"
+        },
+        {
           "version": "1.0.28",
           "buildVersion": "29",
           "date": "2026-12-30",
@@ -41,16 +51,6 @@
           "size": 9285567,
           "minOSVersion": "16.0",
           "sha256": "05914449e0029ddae1d6318978a1cc2dcb91187adf4b5519fda73d4f18baeb7c"
-        },
-        {
-          "version": "1.0.26",
-          "buildVersion": "27",
-          "date": "2026-12-30",
-          "localizedDescription": "1.0.26：gesture 四种手势改为在主线程调用（pinch / two_finger_tap 不再报 Must be called on the main thread）；chat_anchors 改为逐元素按类型判定：跳过图标与窗口根节点（主屏的文件图标不再误判成文件卡），拉丁词按整词匹配（file 不再命中 profile），file_card 要求真是控件，新增 file_card_text 区分「只在文字里提到文件」，新增 mic 反映输入框空闲态，每条判定带 evidence，全 false 时回传页面行便于核对；前台 bundle 先问最近触碰的 App 再信 SpringBoard，不再一律报 com.apple.springboard。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.26_build27.ipa",
-          "size": 9284119,
-          "minOSVersion": "16.0",
-          "sha256": "38a1835f3877710b969fc991d5b2ca5835bfcf67f17084f84f35b3fff8ce7ee3"
         }
       ],
       "appPermissions": {
@@ -68,6 +68,16 @@
       "tintColor": "#12808C",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.29",
+          "buildVersion": "30",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.29：品牌残留清理。服务就绪/失败/停止通知、本地网络权限提示、配对提示、设置页文案、远程网页标题、/skill 手册标题与日志表头里上游的旧名字，中文统一为「掌舵」，其它语言为 Zhangduo；Runner 的本地网络权限说明原来还是 XCTest 模板的英文占位（XCTest 会忽略 ui-testing target 的 INFOPLIST_KEY_），现在由打包步骤写成中文；主 App 的本地网络说明也改成中文。界面类功能未改动，1.0.28 的 chat_anchors 输入行定位与页面读缓存保持不变。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.29_build30.ipa",
+          "size": 2046916,
+          "minOSVersion": "16.0",
+          "sha256": "70e822702a23a52fdcec22b5f51ad98100f97c83d4d071c567d679b2d014603e"
+        },
         {
           "version": "1.0.28",
           "buildVersion": "29",
@@ -87,16 +97,6 @@
           "size": 2043218,
           "minOSVersion": "16.0",
           "sha256": "554e0e73a2e1944ad89d2e9952d4a607975c14bd18fec88936a558456dbc9e8e"
-        },
-        {
-          "version": "1.0.26",
-          "buildVersion": "27",
-          "date": "2026-12-30",
-          "localizedDescription": "1.0.26：gesture 四种手势改为在主线程调用（pinch / two_finger_tap 不再报 Must be called on the main thread）；chat_anchors 改为逐元素按类型判定：跳过图标与窗口根节点（主屏的文件图标不再误判成文件卡），拉丁词按整词匹配（file 不再命中 profile），file_card 要求真是控件，新增 file_card_text 区分「只在文字里提到文件」，新增 mic 反映输入框空闲态，每条判定带 evidence，全 false 时回传页面行便于核对；前台 bundle 先问最近触碰的 App 再信 SpringBoard，不再一律报 com.apple.springboard。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.26_build27.ipa",
-          "size": 2032936,
-          "minOSVersion": "16.0",
-          "sha256": "9d5965adbfbdb2a3eac6c125ba037c48d9d172e46aaf7e2150b0a87df69d4533"
         }
       ],
       "appPermissions": {
@@ -114,6 +114,16 @@
       "tintColor": "#12808C",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.29",
+          "buildVersion": "30",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.29：本轮未改逻辑。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.29_build30.ipa",
+          "size": 103125,
+          "minOSVersion": "16.0",
+          "sha256": "7157806490e2466da893b56a0bef14052a3598197f83e401f95c9b61260b4175"
+        },
         {
           "version": "1.0.28",
           "buildVersion": "29",
@@ -133,16 +143,6 @@
           "size": 103124,
           "minOSVersion": "16.0",
           "sha256": "61cf31e8a138bfa496f513f45ca2305a9c62fc2b03bbca54bec95005cbef777f"
-        },
-        {
-          "version": "1.0.26",
-          "buildVersion": "27",
-          "date": "2026-12-30",
-          "localizedDescription": "1.0.26：本轮未改逻辑。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.26_build27.ipa",
-          "size": 103124,
-          "minOSVersion": "16.0",
-          "sha256": "fa3857b134e92068667d30976eab574c41f54a2f28bc5b616b8281a31a3fff95"
         }
       ],
       "appPermissions": {
