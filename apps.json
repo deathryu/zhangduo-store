@@ -23,6 +23,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.23",
+          "buildVersion": "24",
+          "date": "2026-12-30",
+          "localizedDescription": "修 status 返回 -32603：前台时 backgroundTimeRemaining 是极大值，乘 10 溢出成 inf，JSON 编码整包失败；现在按 -1（不受限）上报。编码失败也不再只回 \"Internal error\"，会带上真实原因。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.23_build24.ipa",
+          "size": 9283590,
+          "minOSVersion": "16.0",
+          "sha256": "59827f865f4772342371bd59bcf5ca1e7ec34bc4f3dbc77256688a137254a020"
+        },
+        {
           "version": "1.0.22",
           "buildVersion": "23",
           "date": "2026-12-30",
@@ -49,6 +59,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.23",
+          "buildVersion": "24",
+          "date": "2026-12-30",
+          "localizedDescription": "修 /schema 缺少 config.get、config.set、status、flow.run 四个方法（含参数说明），方法表从 37 条补到 41 条；status 不再因 inf 编码失败。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.23_build24.ipa",
+          "size": 1981931,
+          "minOSVersion": "13.0",
+          "sha256": "033460455bd503e11b2f37c5ef63c689a6881f19a07f94c89f44a77ae8491cde"
+        },
+        {
           "version": "1.0.22",
           "buildVersion": "23",
           "date": "2026-12-30",
@@ -74,6 +94,16 @@
       "tintColor": "#12808C",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.23",
+          "buildVersion": "24",
+          "date": "2026-12-30",
+          "localizedDescription": "随 1.0.23(24) 同版本出包，功能无变化。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.23_build24.ipa",
+          "size": 103126,
+          "minOSVersion": "16.0",
+          "sha256": "4df5297ce41a016c0c8023fbac64871c0982525f3d5804adb63ac566f0fbdbe5"
+        },
         {
           "version": "1.0.22",
           "buildVersion": "23",

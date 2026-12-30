@@ -1,3 +1,14 @@
+---
+AIGC:
+    Label: "1"
+    ContentProducer: 001191440300708461136T1XGW3
+    ProduceID: 2cfb786f1fc2125dfd730bb76ce0c7d1_b1236668043c11f2b7a2525400f8a581
+    ReservedCode1: +KNl7UlEug8hHnue1CW9L3Kau3jAoazEcb9entYWmBQsPT//HIO2KwOAQXVoeq1D+Jn7HUrDDMV6GpgC0ODFaeSbniBp/VMT2KpTQT7g+ebJsGo68BzN6xB/jaJnpW+wmhl48ZkP22XuYhswY3nKWalRJw6+4b76CkcnXeGyWt7wCxHzYFeRevVRvMg=
+    ContentPropagator: 001191440300708461136T1XGW3
+    PropagateID: 2cfb786f1fc2125dfd730bb76ce0c7d1_b1236668043c11f2b7a2525400f8a581
+    ReservedCode2: +KNl7UlEug8hHnue1CW9L3Kau3jAoazEcb9entYWmBQsPT//HIO2KwOAQXVoeq1D+Jn7HUrDDMV6GpgC0ODFaeSbniBp/VMT2KpTQT7g+ebJsGo68BzN6xB/jaJnpW+wmhl48ZkP22XuYhswY3nKWalRJw6+4b76CkcnXeGyWt7wCxHzYFeRevVRvMg=
+---
+
 # 掌舵源（Zhangduo Source）
 
 deathryu 自用的 iOS 分发源，托管掌舵（Zhangduo）控制台及其配套 Runner、亮度探针的未签名 IPA。
@@ -23,12 +34,13 @@ https://cdn.jsdelivr.net/gh/deathryu/zhangduo-store@main/apps.json
 
 | App | Bundle ID | 版本 |
 | --- | --- | --- |
-| 掌舵 | com.deathryu.zhangduo | 1.0.22 (23) |
-| 掌舵 Runner | com.deathryu.zhangduo.uitests.xctrunner | 1.0.22 (23) |
-| BrightnessProbe | com.deathryu.zhangduo.probe | 1.0.22 (23) |
+| 掌舵 | com.deathryu.zhangduo | 1.0.23 (24) |
+| 掌舵 Runner | com.deathryu.zhangduo.uitests.xctrunner | 1.0.23 (24) |
+| BrightnessProbe | com.deathryu.zhangduo.probe | 1.0.23 (24) |
 
 IPA 需用自己的 Apple ID 签名安装，免费账号每 7 天续期一次。
 
 ## 手动下载
 
 `ipa/` 目录按 `<app>_v<版本>_build<构建号>.ipa` 命名，清单里每组 versions 都带 `size` 与 `sha256`，可自行校验。
+*（内容由AI生成，仅供参考）*
