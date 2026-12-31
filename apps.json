@@ -2,7 +2,7 @@
   "name": "掌舵源",
   "identifier": "com.deathryu.zhangduo.source",
   "subtitle": "掌舵 · Runner · 亮度探针 自建更新源",
-  "description": "deathryu 自用的掌舵（Zhangduo）iOS 控制台，及其配套 UITest Runner 与亮度探针的更新源。仅含未签名 IPA，安装需用自己的 Apple ID 签名。源码仓库保持私有，本仓只放分发产物。",
+  "description": "deathryu 自用的掌舵（Zhangduo）iOS 控制台，及其配套 UITest Runner 与亮度探针的更新源。仅含未签名 IPA，安装需用自己的 Apple ID 签名。源码仓库已公开：github.com/deathryu/zhangduo-build，本仓只放分发产物。",
   "iconURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/icons/zhangduo_512.png",
   "headerURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/icons/zhangduo_512.png",
   "website": "https://github.com/deathryu/zhangduo-store",
@@ -22,6 +22,16 @@
       "tintColor": "#12808C",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.37",
+          "buildVersion": "38",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.37：App 内「使用说明」与「脚本清单」两页修好——脚本清单直连 Runner(8210)，使用说明按 Runner → 主 App → 包内离线三档取，顶部标出正文来源。慢读四项：page_signature 的 icons 默认关、纳入 15 秒预算、慢读排队回 BUSY 并点名占坑的那次读（保证没执行，可安全重试）。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.37_build38.ipa",
+          "size": 9428165,
+          "minOSVersion": "16.0",
+          "sha256": "0ea75870f819eeab2af5d912c19aca4432fa8323c7d163e4ae3ba34f15d03e3a"
+        },
         {
           "version": "1.0.36",
           "buildVersion": "37",
@@ -69,6 +79,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.37",
+          "buildVersion": "38",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.37：与主 App 同版本。page_signature 的 icons 默认关、纳入 15 秒预算；慢读通道排队时回 BUSY。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.37_build38.ipa",
+          "size": 2347742,
+          "minOSVersion": "16.0",
+          "sha256": "12e5b2fa5705fd5a29c220e009bea30f8469ceb0784378b36f80d3d003c50022"
+        },
+        {
           "version": "1.0.36",
           "buildVersion": "37",
           "date": "2026-12-31",
@@ -114,6 +134,16 @@
       "tintColor": "#12808C",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.37",
+          "buildVersion": "38",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.37：与主 App 同版本，仅版本对齐。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.37_build38.ipa",
+          "size": 103122,
+          "minOSVersion": "16.0",
+          "sha256": "52856800b0f45a9b631a3567b4710633d47cb4272e8e3d55cccc7388e815c5fa"
+        },
         {
           "version": "1.0.36",
           "buildVersion": "37",
