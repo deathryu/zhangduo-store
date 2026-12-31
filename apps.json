@@ -23,6 +23,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.30",
+          "buildVersion": "31",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.30：一次补齐三类能力。读屏提速——chat_messages 一次取完整段对话、wait_change 等到画面真的变了再返回、action_id 让重复的重试幂等；锚点修复——中止按钮判 running/stop、语音输入图标不再被当成 mic、空 label 节点不再算成文件卡；另外新增低帧率截图流 stream（几帧看清两次点击之间发生了什么，3MB 封顶，可跳过没变化的帧）与 app_recent/activate_app 增强（列出开过的 App，不带 bundle_id 就能回到上一个 App）。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.30_build31.ipa",
+          "size": 9288927,
+          "minOSVersion": "16.0",
+          "sha256": "66a7f6cb9ed98b1b8b95fc5fb79cdb43250cdc5aef7ef6ebc2a7fbecb0554287"
+        },
+        {
           "version": "1.0.29",
           "buildVersion": "30",
           "date": "2026-12-31",
@@ -41,16 +51,6 @@
           "size": 9285284,
           "minOSVersion": "16.0",
           "sha256": "e074b12c7868399d8b834ff8cafa2da5a216ebeabcfca7c11ed58b066d118dde"
-        },
-        {
-          "version": "1.0.27",
-          "buildVersion": "28",
-          "date": "2026-12-30",
-          "localizedDescription": "1.0.27：chat_anchors 的输入行锚点（send / mic）只从底部区域（band，默认 160pt）的控件里取，聊天正文（TextView）不再能当证据，所以对话里写着「mic」「send」「文件卡」也不会自己把自己判成 true；任何单个元素的标签超过 40 字一律不算证据（聊天气泡会把整段话当成一个 label）；page_signature / page_diff / chat_anchors 在一轮内共用一次快照（700ms 内、同 bundle、同节点上限），长聊天页从三次 1.7~1.9s 的取树压成一次，任何动作都会先清缓存，点完之后的 page_diff 仍是实时读取；page_diff 新增 fresh 参数并回 cached；响应带 snapshot_ms / walk_ms / cached。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.27_build28.ipa",
-          "size": 9285567,
-          "minOSVersion": "16.0",
-          "sha256": "05914449e0029ddae1d6318978a1cc2dcb91187adf4b5519fda73d4f18baeb7c"
         }
       ],
       "appPermissions": {
@@ -68,6 +68,16 @@
       "tintColor": "#12808C",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.30",
+          "buildVersion": "31",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.30：一次补齐三类能力。读屏提速——chat_messages 一次取完整段对话、wait_change 等到画面真的变了再返回、action_id 让重复的重试幂等；锚点修复——中止按钮判 running/stop、语音输入图标不再被当成 mic、空 label 节点不再算成文件卡；另外新增低帧率截图流 stream（几帧看清两次点击之间发生了什么，3MB 封顶，可跳过没变化的帧）与 app_recent/activate_app 增强（列出开过的 App，不带 bundle_id 就能回到上一个 App）。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.30_build31.ipa",
+          "size": 2081007,
+          "minOSVersion": "16.0",
+          "sha256": "c349c8ad4f1b9242a210a590a3da08935f24b7ffb72e700a82aa8c8fb7d1530d"
+        },
         {
           "version": "1.0.29",
           "buildVersion": "30",
@@ -87,16 +97,6 @@
           "size": 2047130,
           "minOSVersion": "16.0",
           "sha256": "6cd18cbe76093602c87ce4120c5b27f5d5ab41d96d43ad8afc34ffb8c9c49d93"
-        },
-        {
-          "version": "1.0.27",
-          "buildVersion": "28",
-          "date": "2026-12-30",
-          "localizedDescription": "1.0.27：chat_anchors 的输入行锚点（send / mic）只从底部区域（band，默认 160pt）的控件里取，聊天正文（TextView）不再能当证据，所以对话里写着「mic」「send」「文件卡」也不会自己把自己判成 true；任何单个元素的标签超过 40 字一律不算证据（聊天气泡会把整段话当成一个 label）；page_signature / page_diff / chat_anchors 在一轮内共用一次快照（700ms 内、同 bundle、同节点上限），长聊天页从三次 1.7~1.9s 的取树压成一次，任何动作都会先清缓存，点完之后的 page_diff 仍是实时读取；page_diff 新增 fresh 参数并回 cached；响应带 snapshot_ms / walk_ms / cached。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.27_build28.ipa",
-          "size": 2043218,
-          "minOSVersion": "16.0",
-          "sha256": "554e0e73a2e1944ad89d2e9952d4a607975c14bd18fec88936a558456dbc9e8e"
         }
       ],
       "appPermissions": {
@@ -114,6 +114,16 @@
       "tintColor": "#12808C",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.30",
+          "buildVersion": "31",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.30：本轮未改逻辑。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.30_build31.ipa",
+          "size": 103122,
+          "minOSVersion": "16.0",
+          "sha256": "f22f650ad8cf75abf73420cd6ae180bbe4c6352b39e1c0d2e062895c521adf43"
+        },
         {
           "version": "1.0.29",
           "buildVersion": "30",
@@ -133,16 +143,6 @@
           "size": 103124,
           "minOSVersion": "16.0",
           "sha256": "e7bdfe5be237f3bd83a2d28f86dcab026f205b43f35068dd37296c731d247461"
-        },
-        {
-          "version": "1.0.27",
-          "buildVersion": "28",
-          "date": "2026-12-30",
-          "localizedDescription": "1.0.27：本轮未改逻辑。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.27_build28.ipa",
-          "size": 103124,
-          "minOSVersion": "16.0",
-          "sha256": "61cf31e8a138bfa496f513f45ca2305a9c62fc2b03bbca54bec95005cbef777f"
         }
       ],
       "appPermissions": {
