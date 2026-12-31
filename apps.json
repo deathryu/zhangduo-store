@@ -17,11 +17,21 @@
       "bundleIdentifier": "com.deathryu.zhangduo",
       "developerName": "deathryu",
       "subtitle": "iOS 控制台主程序",
-      "localizedDescription": "掌舵主程序。提供屏幕亮度读写与守护、常亮开关（持久化，重启自动恢复）、无障碍读屏 page_source、事件注入、剪贴板、App 内自绘遮罩、审计日志与档案查询等能力。1.0.22 起支持 config.get / config.set / status / flow.run 四个 Runner 侧接口，回主屏带可配置重试与分类失败信息。1.0.24 起新增七个接口：gesture（双指缩放/旋转/双指点击/长按拖拽）、cleanup（回主屏并清 Spotlight 残余）、doctor（一键只读巡检）、app_cache（App 身份记忆库）、page_signature（页面签名与控件锚点）、page_diff（页面局部差分）、chat_anchors（聊天场景锚点），接口总数 41 增至 48。",
+      "localizedDescription": "掌舵主程序。提供屏幕亮度读写与守护、常亮开关（持久化，重启自动恢复）、无障碍读屏 page_source、事件注入、剪贴板、App 内自绘遮罩、审计日志与档案查询等能力。1.0.22 起支持 config.get / config.set / status / flow.run 四个 Runner 侧接口，回主屏带可配置重试与分类失败信息。1.0.24 起新增七个接口：gesture（双指缩放/旋转/双指点击/长按拖拽）、cleanup（回主屏并清 Spotlight 残余）、doctor（一键只读巡检）、app_cache（App 身份记忆库）、page_signature（页面签名与控件锚点）、page_diff（页面局部差分）、chat_anchors（聊天场景锚点），接口总数 41 增至 48。 1.0.28 起接口收敛为 52 个：删掉 collect / scroll_to_element / scroll / pasteboard_set / open_url / snapshot_bench / rotate / tap_element / flow.run 这批长期无调用的入口，连同整套 /stream 视频流与网页控制台。连拍能力由 stream{count,changed_only} 承担，只读 count / signature 就能判断屏幕有没有变，不花图片 token。",
       "iconURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/icons/zhangduo_512.png",
       "tintColor": "#12808C",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.32",
+          "buildVersion": "33",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.32：主程序逻辑未改，仅版本号对齐 Runner（本轮改动都在 Runner 侧）。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.32_build33.ipa",
+          "size": 9233363,
+          "minOSVersion": "16.0",
+          "sha256": "5a3f545f14ef162193a2d59a258ebf0a7fc458d4bbe133370a72facfd2edb2cb"
+        },
         {
           "version": "1.0.31",
           "buildVersion": "32",
@@ -63,11 +73,21 @@
       "bundleIdentifier": "com.deathryu.zhangduo.uitests.xctrunner",
       "developerName": "deathryu",
       "subtitle": "XCUITest 执行器（8210）",
-      "localizedDescription": "掌舵配套的 XCTest Runner，监听 8210/8201 提供动作执行接口。1.0.22 起新增 config.get、config.set、status、flow.run，支持动态参数透传与批量流程执行；回主屏增加可配置重试轮数与间隔，失败原因分三类并带 frontmost_pid / springboard_pid。显示名改为「掌舵 Runner」。1.0.24 起新增 gesture、cleanup、doctor、app_cache、page_signature、page_diff、chat_anchors 七个动作方法，接口总数 41 增至 48。",
+      "localizedDescription": "掌舵配套的 XCTest Runner，监听 8210/8201 提供动作执行接口。1.0.22 起新增 config.get、config.set、status、flow.run，支持动态参数透传与批量流程执行；回主屏增加可配置重试轮数与间隔，失败原因分三类并带 frontmost_pid / springboard_pid。显示名改为「掌舵 Runner」。1.0.24 起新增 gesture、cleanup、doctor、app_cache、page_signature、page_diff、chat_anchors 七个动作方法，接口总数 41 增至 48。 1.0.28 起接口收敛为 52 个，并带四路 RPC 通道与脚本通道隔离；1.0.32 起内置 acceptance 一键验收脚本。",
       "iconURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/icons/zhangduo_512.png",
       "tintColor": "#12808C",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.32",
+          "buildVersion": "33",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.32：三轮瘦身 + 地基改造。删掉 9 个没人调用的接口、整套 /stream 视频流（约 58KB）和整个网页控制台（约 108KB）；RPC 拆成四路通道（普通/慢读/动作/脚本），长读不再堵住点击；script.run 挪进独立通道，脚本里写死循环只会废掉脚本通道，其它接口照常；scroll_until_stable 加 budget_ms 总时长上限（默认 4.5s）与 max_scrolls 4，超时明确回 budget_exhausted；启动黑屏治理；判稳采样降到 150/16 提速；新增内置脚本 acceptance，一次 script.run{name:\"acceptance\"} 直接给 JSON 验收结论。接口总数 52。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.32_build33.ipa",
+          "size": 2135547,
+          "minOSVersion": "16.0",
+          "sha256": "1693c2191c0d64329be36dbebd3ad0bebd668f8793b5d09e052b81d3e126c8be"
+        },
         {
           "version": "1.0.31",
           "buildVersion": "32",
@@ -109,11 +129,21 @@
       "bundleIdentifier": "com.deathryu.zhangduo.probe",
       "developerName": "deathryu",
       "subtitle": "亮度读写验证探针",
-      "localizedDescription": "用于验证 UIScreen 亮度读写、软件调光与常亮状态是否按预期生效的极简探针。1.0.22(23) 未改逻辑，随主包同版本号出包，保证三包版本一致。1.0.24(25) 未改逻辑，随主包同版本号出包。",
+      "localizedDescription": "用于验证 UIScreen 亮度读写、软件调光与常亮状态是否按预期生效的极简探针。1.0.22(23) 未改逻辑，随主包同版本号出包，保证三包版本一致。1.0.24(25) 未改逻辑，随主包同版本号出包。 1.0.32(33) 未改逻辑，随主包同版本号出包。",
       "iconURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/icons/zhangduo_512.png",
       "tintColor": "#12808C",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.32",
+          "buildVersion": "33",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.32：未改逻辑，仅版本号对齐。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.32_build33.ipa",
+          "size": 103124,
+          "minOSVersion": "16.0",
+          "sha256": "9973e34c12d54c5363be4c48c9043beb4dfd44537175d16db646eb88e78127d0"
+        },
         {
           "version": "1.0.31",
           "buildVersion": "32",
