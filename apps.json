@@ -23,6 +23,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.36",
+          "buildVersion": "37",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.36（37）：新增「使用说明」页与「脚本清单」页。说明书优先读 Runner 生成的 GET /manual（和实现同源），Runner 没在跑时回退包内离线版。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.36_build37.ipa",
+          "size": 9413732,
+          "minOSVersion": "16.0",
+          "sha256": "5871cf52d5b1e28d57895c9e44be92b7302e36fc2b69889813dc82ae8c5ecd8f"
+        },
+        {
           "version": "1.0.35",
           "buildVersion": "36",
           "date": "2026-12-31",
@@ -41,16 +51,6 @@
           "size": 9239779,
           "minOSVersion": "16.0",
           "sha256": "6608762383612e912c254293e14ca402ba3670e1cda59d4d62219e6cb095cd7c"
-        },
-        {
-          "version": "1.0.33",
-          "buildVersion": "34",
-          "date": "2026-12-31",
-          "localizedDescription": "1.0.33：主程序逻辑未改，仅版本号对齐 Runner（本轮改动都在 Runner 侧）。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.33_build34.ipa",
-          "size": 9234714,
-          "minOSVersion": "16.0",
-          "sha256": "94b542055c2e919bc9f89978db52999ea3153849abe093bc79c487d9e14456ce"
         }
       ],
       "appPermissions": {
@@ -68,6 +68,16 @@
       "tintColor": "#12808C",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.36",
+          "buildVersion": "37",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.36（37）：内置中文说明书 GET /manual（免鉴权、不含设备信息/token/日志），新增 help RPC 与 script.stats；脚本双路线（头注释 @routes + route 参数，可按脚本×路线看 p95）；GET /scripts 供 App 脚本清单页读取；/quick 动作表抽成单一来源。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.36_build37.ipa",
+          "size": 2346723,
+          "minOSVersion": "16.0",
+          "sha256": "8f893d4fd01280ca4b3d84e5aba918d3bf859c42192f78c54dccac997cd276d4"
+        },
         {
           "version": "1.0.35",
           "buildVersion": "36",
@@ -87,16 +97,6 @@
           "size": 2209840,
           "minOSVersion": "16.0",
           "sha256": "dd5624270739c4adb522864f62ea5f8969052c503bab3828a58476333c12dcf7"
-        },
-        {
-          "version": "1.0.33",
-          "buildVersion": "34",
-          "date": "2026-12-31",
-          "localizedDescription": "1.0.33：新增 icon_memory —— 给「没有文字、只有抽象图标」的按钮起名字。第三方 App 底栏/工具栏那类控件 label 与 identifier 都是空的，anchors 直接跳过、find_element 无从匹配、OCR 也没字可读，能拿到的只有位置。于是按「bundle + 页面签名 + 屏幕相对坐标」把它记下来：page_signature 多返回两个列表，icons 是已起过名的（几何对上即命中，签名一致记 same_page，只有位置对上记 moved 并降置信度），unlabeled 是当前页还没起名的（最多 8 个，带 index）。写入用 icon_memory{action:\"set\", label:\"…\", index:0}，也支持 point / x,y / frame 定位；list / delete / clear 管理。只报告「这是什么、在哪」，永远不自动点。存 Runner 本地 UserDefaults，单 App 上限 120 条、总计 600 条，按最近更新淘汰。acceptance 增加第 9 项自检，仍然全只读。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.33_build34.ipa",
-          "size": 2181871,
-          "minOSVersion": "16.0",
-          "sha256": "36f874607478bbe43a79f648851ff697a5a429a5617ee4e1b82cf87f6355c6b6"
         }
       ],
       "appPermissions": {
@@ -114,6 +114,16 @@
       "tintColor": "#12808C",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.36",
+          "buildVersion": "37",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.36（37）：版本号对齐，无逻辑改动。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.36_build37.ipa",
+          "size": 103121,
+          "minOSVersion": "16.0",
+          "sha256": "d55875c79da13d01fc8e3600522e91f732fb59b196dbc08a04641e1be40bf126"
+        },
         {
           "version": "1.0.35",
           "buildVersion": "36",
@@ -133,16 +143,6 @@
           "size": 103122,
           "minOSVersion": "16.0",
           "sha256": "f6e4fdcffad41037fe7528424ffccad7ee731241e2941f66c176f2975849bed8"
-        },
-        {
-          "version": "1.0.33",
-          "buildVersion": "34",
-          "date": "2026-12-31",
-          "localizedDescription": "1.0.33：未改逻辑，仅版本号对齐。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.33_build34.ipa",
-          "size": 103124,
-          "minOSVersion": "16.0",
-          "sha256": "0c598d48c0fe34b9efc2a3a3f844939019811cd5383a10a4f2a8dbb4d6cd430b"
         }
       ],
       "appPermissions": {
