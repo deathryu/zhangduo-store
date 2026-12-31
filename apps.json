@@ -82,11 +82,11 @@
           "version": "1.0.37",
           "buildVersion": "38",
           "date": "2026-12-31",
-          "localizedDescription": "1.0.37：与主 App 同版本。page_signature 的 icons 默认关、纳入 15 秒预算；慢读通道排队时回 BUSY。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.37_build38.ipa",
-          "size": 2347742,
+          "localizedDescription": "1.0.37（38）· Runner 重建：修复点开即最小化、XCTest 自动化授权密码框来不及输入的问题。版本号保持 1.0.37，本次只更新 Runner，主 App 与探针不变。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.37_build38-r2.ipa",
+          "size": "2348320",
           "minOSVersion": "16.0",
-          "sha256": "12e5b2fa5705fd5a29c220e009bea30f8469ceb0784378b36f80d3d003c50022"
+          "sha256": "78b55e838d20ac83c3adedbd4864cfe1e5535467d71f5b8e198c74c48a63ca3b"
         },
         {
           "version": "1.0.36",
