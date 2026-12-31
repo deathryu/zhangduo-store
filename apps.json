@@ -79,6 +79,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.38",
+          "buildVersion": "39",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.38（39）· 修 Runner 一打开就最小化：删掉误把「看到授权密码界面」当成「已输完」的 1 秒捷径，改为界面出现后至少再等 20 秒、底线 45 秒；锁屏与界面失去激活都留在前台；等待窗口 120 秒。主 App 与探针本次未更新，仍为 1.0.37（38）。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.38_build39.ipa",
+          "size": "2347733",
+          "minOSVersion": "16.0",
+          "sha256": "0ba56e6f1af49e9a163c28d7aff806d3ed409d70a73f89327ca315b0bb763b1b"
+        },
+        {
           "version": "1.0.37",
           "buildVersion": "38",
           "date": "2026-12-31",
