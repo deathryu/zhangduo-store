@@ -23,6 +23,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.34",
+          "buildVersion": "35",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.34：主程序逻辑未改，仅版本号对齐 Runner（本轮改动都在 Runner 侧）。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.34_build35.ipa",
+          "size": 9239779,
+          "minOSVersion": "16.0",
+          "sha256": "6608762383612e912c254293e14ca402ba3670e1cda59d4d62219e6cb095cd7c"
+        },
+        {
           "version": "1.0.33",
           "buildVersion": "34",
           "date": "2026-12-31",
@@ -61,16 +71,6 @@
           "size": 9288927,
           "minOSVersion": "16.0",
           "sha256": "66a7f6cb9ed98b1b8b95fc5fb79cdb43250cdc5aef7ef6ebc2a7fbecb0554287"
-        },
-        {
-          "version": "1.0.29",
-          "buildVersion": "30",
-          "date": "2026-12-31",
-          "localizedDescription": "1.0.29：品牌残留清理。服务就绪/失败/停止通知、本地网络权限提示、配对提示、设置页文案、远程网页标题、/skill 手册标题与日志表头里上游的旧名字，中文统一为「掌舵」，其它语言为 Zhangduo；Runner 的本地网络权限说明原来还是 XCTest 模板的英文占位（XCTest 会忽略 ui-testing target 的 INFOPLIST_KEY_），现在由打包步骤写成中文；主 App 的本地网络说明也改成中文。界面类功能未改动，1.0.28 的 chat_anchors 输入行定位与页面读缓存保持不变。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.29_build30.ipa",
-          "size": 9286560,
-          "minOSVersion": "16.0",
-          "sha256": "6e9d4b015a21c71bca6878237f6f139f5b40a1a5819b8de9aafd3203c0d4b9dd"
         }
       ],
       "appPermissions": {
@@ -83,11 +83,21 @@
       "bundleIdentifier": "com.deathryu.zhangduo.uitests.xctrunner",
       "developerName": "deathryu",
       "subtitle": "XCUITest 执行器（8210）",
-      "localizedDescription": "掌舵配套的 XCTest Runner，监听 8210/8201 提供动作执行接口。1.0.22 起新增 config.get、config.set、status、flow.run，支持动态参数透传与批量流程执行；回主屏增加可配置重试轮数与间隔，失败原因分三类并带 frontmost_pid / springboard_pid。显示名改为「掌舵 Runner」。1.0.24 起新增 gesture、cleanup、doctor、app_cache、page_signature、page_diff、chat_anchors 七个动作方法，接口总数 41 增至 48。 1.0.28 起接口收敛为 52 个，并带四路 RPC 通道与脚本通道隔离；1.0.32 起内置 acceptance 一键验收脚本。 1.0.33 起 icon_memory 让无字图标按钮可命名、可复用。",
+      "localizedDescription": "掌舵配套的 XCTest Runner，监听 8210/8201 提供动作执行接口。1.0.22 起新增 config.get、config.set、status、flow.run，支持动态参数透传与批量流程执行；回主屏增加可配置重试轮数与间隔，失败原因分三类并带 frontmost_pid / springboard_pid。显示名改为「掌舵 Runner」。1.0.24 起新增 gesture、cleanup、doctor、app_cache、page_signature、page_diff、chat_anchors 七个动作方法，接口总数 41 增至 48。 1.0.28 起接口收敛为 52 个，并带四路 RPC 通道与脚本通道隔离；1.0.32 起内置 acceptance 一键验收脚本。 1.0.33 起 icon_memory 让无字图标按钮可命名、可复用。 1.0.34 起图标记忆库带视觉指纹：每个名字旁再存该控件的 64 位 dHash（自身矩形裁出、等比装入 32×32 灰度、box 滤波到 9×8、逐行比较相邻格），8 字节，忽略亮度、对比度、颜色与缩放。icon_memory 新增 op:\"match\" 按图形在当前屏找回、op:\"refresh\" 改版后重拍；page_signature 支持 visual:true 二次确认，只升降置信度不否决。",
       "iconURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/icons/zhangduo_512.png",
       "tintColor": "#12808C",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.34",
+          "buildVersion": "35",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.34：图标记忆库加视觉指纹（裁剪 → 32×32 灰度 → dHash 64bit → 汉明距离）。set 顺手存下被命名控件的图形；新增 match 按图形在当前屏找回（返回 found / distance / ambiguous），refresh 在改版或换机型后重拍指纹。page_signature 支持 visual:true 做二次确认：图形吻合则升置信度，不吻合降为 0.4 并标 suspect，但不否决几何命中——裁剪框松紧本身就能拉开十来个 bit。实测同一图形紧裁剪 0-6 bit、不同图形 16+ bit，宽两成的裁剪框即可到 10 bit 上下，故默认阈值 10/64 且只作建议。acceptance 仍全只读，第 9 项 detail 多返回 with_fp。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.34_build35.ipa",
+          "size": 2209840,
+          "minOSVersion": "16.0",
+          "sha256": "dd5624270739c4adb522864f62ea5f8969052c503bab3828a58476333c12dcf7"
+        },
         {
           "version": "1.0.33",
           "buildVersion": "34",
@@ -127,16 +137,6 @@
           "size": 2081007,
           "minOSVersion": "16.0",
           "sha256": "c349c8ad4f1b9242a210a590a3da08935f24b7ffb72e700a82aa8c8fb7d1530d"
-        },
-        {
-          "version": "1.0.29",
-          "buildVersion": "30",
-          "date": "2026-12-31",
-          "localizedDescription": "1.0.29：品牌残留清理。服务就绪/失败/停止通知、本地网络权限提示、配对提示、设置页文案、远程网页标题、/skill 手册标题与日志表头里上游的旧名字，中文统一为「掌舵」，其它语言为 Zhangduo；Runner 的本地网络权限说明原来还是 XCTest 模板的英文占位（XCTest 会忽略 ui-testing target 的 INFOPLIST_KEY_），现在由打包步骤写成中文；主 App 的本地网络说明也改成中文。界面类功能未改动，1.0.28 的 chat_anchors 输入行定位与页面读缓存保持不变。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.29_build30.ipa",
-          "size": 2046916,
-          "minOSVersion": "16.0",
-          "sha256": "70e822702a23a52fdcec22b5f51ad98100f97c83d4d071c567d679b2d014603e"
         }
       ],
       "appPermissions": {
@@ -149,11 +149,21 @@
       "bundleIdentifier": "com.deathryu.zhangduo.probe",
       "developerName": "deathryu",
       "subtitle": "亮度读写验证探针",
-      "localizedDescription": "用于验证 UIScreen 亮度读写、软件调光与常亮状态是否按预期生效的极简探针。1.0.22(23) 未改逻辑，随主包同版本号出包，保证三包版本一致。1.0.24(25) 未改逻辑，随主包同版本号出包。 1.0.32(33) 未改逻辑，随主包同版本号出包。 1.0.33(34) 未改逻辑，随主包同版本号出包。",
+      "localizedDescription": "用于验证 UIScreen 亮度读写、软件调光与常亮状态是否按预期生效的极简探针。1.0.22(23) 未改逻辑，随主包同版本号出包，保证三包版本一致。1.0.24(25) 未改逻辑，随主包同版本号出包。 1.0.32(33) 未改逻辑，随主包同版本号出包。 1.0.33(34) 未改逻辑，随主包同版本号出包。 1.0.34(35) 未改逻辑，随主包同版本号出包。",
       "iconURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/icons/zhangduo_512.png",
       "tintColor": "#12808C",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.34",
+          "buildVersion": "35",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.34：未改逻辑，仅版本号对齐。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.34_build35.ipa",
+          "size": 103122,
+          "minOSVersion": "16.0",
+          "sha256": "f6e4fdcffad41037fe7528424ffccad7ee731241e2941f66c176f2975849bed8"
+        },
         {
           "version": "1.0.33",
           "buildVersion": "34",
@@ -193,16 +203,6 @@
           "size": 103122,
           "minOSVersion": "16.0",
           "sha256": "f22f650ad8cf75abf73420cd6ae180bbe4c6352b39e1c0d2e062895c521adf43"
-        },
-        {
-          "version": "1.0.29",
-          "buildVersion": "30",
-          "date": "2026-12-31",
-          "localizedDescription": "1.0.29：本轮未改逻辑。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.29_build30.ipa",
-          "size": 103125,
-          "minOSVersion": "16.0",
-          "sha256": "7157806490e2466da893b56a0bef14052a3598197f83e401f95c9b61260b4175"
         }
       ],
       "appPermissions": {
