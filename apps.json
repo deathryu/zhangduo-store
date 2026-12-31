@@ -23,6 +23,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.33",
+          "buildVersion": "34",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.33：主程序逻辑未改，仅版本号对齐 Runner（本轮改动都在 Runner 侧）。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.33_build34.ipa",
+          "size": 9234714,
+          "minOSVersion": "16.0",
+          "sha256": "94b542055c2e919bc9f89978db52999ea3153849abe093bc79c487d9e14456ce"
+        },
+        {
           "version": "1.0.32",
           "buildVersion": "33",
           "date": "2026-12-31",
@@ -73,11 +83,21 @@
       "bundleIdentifier": "com.deathryu.zhangduo.uitests.xctrunner",
       "developerName": "deathryu",
       "subtitle": "XCUITest 执行器（8210）",
-      "localizedDescription": "掌舵配套的 XCTest Runner，监听 8210/8201 提供动作执行接口。1.0.22 起新增 config.get、config.set、status、flow.run，支持动态参数透传与批量流程执行；回主屏增加可配置重试轮数与间隔，失败原因分三类并带 frontmost_pid / springboard_pid。显示名改为「掌舵 Runner」。1.0.24 起新增 gesture、cleanup、doctor、app_cache、page_signature、page_diff、chat_anchors 七个动作方法，接口总数 41 增至 48。 1.0.28 起接口收敛为 52 个，并带四路 RPC 通道与脚本通道隔离；1.0.32 起内置 acceptance 一键验收脚本。",
+      "localizedDescription": "掌舵配套的 XCTest Runner，监听 8210/8201 提供动作执行接口。1.0.22 起新增 config.get、config.set、status、flow.run，支持动态参数透传与批量流程执行；回主屏增加可配置重试轮数与间隔，失败原因分三类并带 frontmost_pid / springboard_pid。显示名改为「掌舵 Runner」。1.0.24 起新增 gesture、cleanup、doctor、app_cache、page_signature、page_diff、chat_anchors 七个动作方法，接口总数 41 增至 48。 1.0.28 起接口收敛为 52 个，并带四路 RPC 通道与脚本通道隔离；1.0.32 起内置 acceptance 一键验收脚本。 1.0.33 起 icon_memory 让无字图标按钮可命名、可复用。",
       "iconURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/icons/zhangduo_512.png",
       "tintColor": "#12808C",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.33",
+          "buildVersion": "34",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.33：新增 icon_memory —— 给「没有文字、只有抽象图标」的按钮起名字。第三方 App 底栏/工具栏那类控件 label 与 identifier 都是空的，anchors 直接跳过、find_element 无从匹配、OCR 也没字可读，能拿到的只有位置。于是按「bundle + 页面签名 + 屏幕相对坐标」把它记下来：page_signature 多返回两个列表，icons 是已起过名的（几何对上即命中，签名一致记 same_page，只有位置对上记 moved 并降置信度），unlabeled 是当前页还没起名的（最多 8 个，带 index）。写入用 icon_memory{action:\"set\", label:\"…\", index:0}，也支持 point / x,y / frame 定位；list / delete / clear 管理。只报告「这是什么、在哪」，永远不自动点。存 Runner 本地 UserDefaults，单 App 上限 120 条、总计 600 条，按最近更新淘汰。acceptance 增加第 9 项自检，仍然全只读。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.33_build34.ipa",
+          "size": 2181871,
+          "minOSVersion": "16.0",
+          "sha256": "36f874607478bbe43a79f648851ff697a5a429a5617ee4e1b82cf87f6355c6b6"
+        },
         {
           "version": "1.0.32",
           "buildVersion": "33",
@@ -129,11 +149,21 @@
       "bundleIdentifier": "com.deathryu.zhangduo.probe",
       "developerName": "deathryu",
       "subtitle": "亮度读写验证探针",
-      "localizedDescription": "用于验证 UIScreen 亮度读写、软件调光与常亮状态是否按预期生效的极简探针。1.0.22(23) 未改逻辑，随主包同版本号出包，保证三包版本一致。1.0.24(25) 未改逻辑，随主包同版本号出包。 1.0.32(33) 未改逻辑，随主包同版本号出包。",
+      "localizedDescription": "用于验证 UIScreen 亮度读写、软件调光与常亮状态是否按预期生效的极简探针。1.0.22(23) 未改逻辑，随主包同版本号出包，保证三包版本一致。1.0.24(25) 未改逻辑，随主包同版本号出包。 1.0.32(33) 未改逻辑，随主包同版本号出包。 1.0.33(34) 未改逻辑，随主包同版本号出包。",
       "iconURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/icons/zhangduo_512.png",
       "tintColor": "#12808C",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.33",
+          "buildVersion": "34",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.33：未改逻辑，仅版本号对齐。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.33_build34.ipa",
+          "size": 103124,
+          "minOSVersion": "16.0",
+          "sha256": "0c598d48c0fe34b9efc2a3a3f844939019811cd5383a10a4f2a8dbb4d6cd430b"
+        },
         {
           "version": "1.0.32",
           "buildVersion": "33",
