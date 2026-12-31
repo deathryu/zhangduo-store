@@ -23,6 +23,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.35",
+          "buildVersion": "36",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.35（36）：配置新增字符串键（quick_token / client_name），/whoami 回带 client_name。入口在 Runner，本次主包随版本对齐。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.35_build36.ipa",
+          "size": 9256254,
+          "minOSVersion": "16.0",
+          "sha256": "99b0338f17041d78ea2079b407423935fbaa1b73cd54dcb78c3a72e23e5e65c3"
+        },
+        {
           "version": "1.0.34",
           "buildVersion": "35",
           "date": "2026-12-31",
@@ -41,36 +51,6 @@
           "size": 9234714,
           "minOSVersion": "16.0",
           "sha256": "94b542055c2e919bc9f89978db52999ea3153849abe093bc79c487d9e14456ce"
-        },
-        {
-          "version": "1.0.32",
-          "buildVersion": "33",
-          "date": "2026-12-31",
-          "localizedDescription": "1.0.32：主程序逻辑未改，仅版本号对齐 Runner（本轮改动都在 Runner 侧）。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.32_build33.ipa",
-          "size": 9233363,
-          "minOSVersion": "16.0",
-          "sha256": "5a3f545f14ef162193a2d59a258ebf0a7fc458d4bbe133370a72facfd2edb2cb"
-        },
-        {
-          "version": "1.0.31",
-          "buildVersion": "32",
-          "date": "2026-12-31",
-          "localizedDescription": "1.0.31：本轮逻辑未改，仅版本号对齐 Runner（改动都在 Runner 侧）。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.31_build32.ipa",
-          "size": 9291261,
-          "minOSVersion": "16.0",
-          "sha256": "a32c92e055121e4d42f9ff09ae8e5dc09d757dce71d692ce3c7bb58864adfc28"
-        },
-        {
-          "version": "1.0.30",
-          "buildVersion": "31",
-          "date": "2026-12-31",
-          "localizedDescription": "1.0.30：一次补齐三类能力。读屏提速——chat_messages 一次取完整段对话、wait_change 等到画面真的变了再返回、action_id 让重复的重试幂等；锚点修复——中止按钮判 running/stop、语音输入图标不再被当成 mic、空 label 节点不再算成文件卡；另外新增低帧率截图流 stream（几帧看清两次点击之间发生了什么，3MB 封顶，可跳过没变化的帧）与 app_recent/activate_app 增强（列出开过的 App，不带 bundle_id 就能回到上一个 App）。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.30_build31.ipa",
-          "size": 9288927,
-          "minOSVersion": "16.0",
-          "sha256": "66a7f6cb9ed98b1b8b95fc5fb79cdb43250cdc5aef7ef6ebc2a7fbecb0554287"
         }
       ],
       "appPermissions": {
@@ -88,6 +68,16 @@
       "tintColor": "#12808C",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.35",
+          "buildVersion": "36",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.35（36）：新增 GET /quick 入口 —— 快捷指令「获取 URL 内容」直接打 127.0.0.1:8210/quick。dim/bright/idle/status 免配置，script 需 quick_token；仅 loopback，单动作并发保护 + 0.7 秒回放。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.35_build36.ipa",
+          "size": 2231807,
+          "minOSVersion": "16.0",
+          "sha256": "82f18afe7bc475292781d8ea799bc31852bd67d2c9d15c5574f120d494ddaaa8"
+        },
         {
           "version": "1.0.34",
           "buildVersion": "35",
@@ -107,36 +97,6 @@
           "size": 2181871,
           "minOSVersion": "16.0",
           "sha256": "36f874607478bbe43a79f648851ff697a5a429a5617ee4e1b82cf87f6355c6b6"
-        },
-        {
-          "version": "1.0.32",
-          "buildVersion": "33",
-          "date": "2026-12-31",
-          "localizedDescription": "1.0.32：三轮瘦身 + 地基改造。删掉 9 个没人调用的接口、整套 /stream 视频流（约 58KB）和整个网页控制台（约 108KB）；RPC 拆成四路通道（普通/慢读/动作/脚本），长读不再堵住点击；script.run 挪进独立通道，脚本里写死循环只会废掉脚本通道，其它接口照常；scroll_until_stable 加 budget_ms 总时长上限（默认 4.5s）与 max_scrolls 4，超时明确回 budget_exhausted；启动黑屏治理；判稳采样降到 150/16 提速；新增内置脚本 acceptance，一次 script.run{name:\"acceptance\"} 直接给 JSON 验收结论。接口总数 52。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.32_build33.ipa",
-          "size": 2135547,
-          "minOSVersion": "16.0",
-          "sha256": "1693c2191c0d64329be36dbebd3ad0bebd668f8793b5d09e052b81d3e126c8be"
-        },
-        {
-          "version": "1.0.31",
-          "buildVersion": "32",
-          "date": "2026-12-31",
-          "localizedDescription": "1.0.31：四件一起改。① chat_messages 恒返回 0 条——根因是输入行锚点取反了：消息气泡和输入框都是 TextView，原来取最靠上的那个当输入行，结果锚在第一条消息上、截断线被压到列表顶端，候选池直接空了。改成按最底部那一行定位（和 chat_anchors 同一套逻辑），并按 id 排除输入框，定位失败时退化为全屏扫描，页面上明明有消息就绝不返回空。② 文件卡漏判——文件卡贴在聊天区中部、离输入行很远，band 扫不到，而且 label 是文件名本身不含「文件」二字。改成独立全屏判定：先认 id（file_preview / file_card / attachment），再认关键词，再认文档扩展名，label 非空才算，空会话仍为 false。③ 新增 scroll_until_stable（别名 scroll_until）：朝一个方向滚到画面不动为止，返回滚了几次，替代瞎滑。复用的是 scroll 已有的 moved/at_end 判定。已知限制写在返回里：签名稳定只说明画面不再变化、不等于撞到物理底部，且这个调用会移动屏幕（不改任何数据，滚回同样次数即可复位）。④ 通知图标走现代通道——打包时用 actool 生成真 Assets.car 并写入 CFBundleIconName=AppIcon，同时保留 CFBundleIconFiles 作旧通道兜底；包内 PNG 早在 1.0.30 就验过是舵轮，但通知横幅一直给老 iCTRL 图，指向按「显示名 + bundle id」键控的图标缓存。actool 失败时自动退回旧通道，不会变成空白图标。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.31_build32.ipa",
-          "size": 2330008,
-          "minOSVersion": "16.0",
-          "sha256": "fbb397ff9d3fb71339492f0f5f8fe402c1e5320d63747102f4eb6369f6e17c3c"
-        },
-        {
-          "version": "1.0.30",
-          "buildVersion": "31",
-          "date": "2026-12-31",
-          "localizedDescription": "1.0.30：一次补齐三类能力。读屏提速——chat_messages 一次取完整段对话、wait_change 等到画面真的变了再返回、action_id 让重复的重试幂等；锚点修复——中止按钮判 running/stop、语音输入图标不再被当成 mic、空 label 节点不再算成文件卡；另外新增低帧率截图流 stream（几帧看清两次点击之间发生了什么，3MB 封顶，可跳过没变化的帧）与 app_recent/activate_app 增强（列出开过的 App，不带 bundle_id 就能回到上一个 App）。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.30_build31.ipa",
-          "size": 2081007,
-          "minOSVersion": "16.0",
-          "sha256": "c349c8ad4f1b9242a210a590a3da08935f24b7ffb72e700a82aa8c8fb7d1530d"
         }
       ],
       "appPermissions": {
@@ -154,6 +114,16 @@
       "tintColor": "#12808C",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.35",
+          "buildVersion": "36",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.35（36）：版本号对齐，无逻辑改动。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.35_build36.ipa",
+          "size": 103126,
+          "minOSVersion": "16.0",
+          "sha256": "8ad09aa5f5fdb712c3ff3a50f91815b0300bc10a2030c8ce374f798e38a8902f"
+        },
         {
           "version": "1.0.34",
           "buildVersion": "35",
@@ -173,36 +143,6 @@
           "size": 103124,
           "minOSVersion": "16.0",
           "sha256": "0c598d48c0fe34b9efc2a3a3f844939019811cd5383a10a4f2a8dbb4d6cd430b"
-        },
-        {
-          "version": "1.0.32",
-          "buildVersion": "33",
-          "date": "2026-12-31",
-          "localizedDescription": "1.0.32：未改逻辑，仅版本号对齐。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.32_build33.ipa",
-          "size": 103124,
-          "minOSVersion": "16.0",
-          "sha256": "9973e34c12d54c5363be4c48c9043beb4dfd44537175d16db646eb88e78127d0"
-        },
-        {
-          "version": "1.0.31",
-          "buildVersion": "32",
-          "date": "2026-12-31",
-          "localizedDescription": "1.0.31：本轮未改逻辑，仅版本号对齐。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.31_build32.ipa",
-          "size": 103126,
-          "minOSVersion": "16.0",
-          "sha256": "75f5203027d49f5cbea88ac0a05c1596280d0b1feed5631546eaf2be70370af0"
-        },
-        {
-          "version": "1.0.30",
-          "buildVersion": "31",
-          "date": "2026-12-31",
-          "localizedDescription": "1.0.30：本轮未改逻辑。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.30_build31.ipa",
-          "size": 103122,
-          "minOSVersion": "16.0",
-          "sha256": "f22f650ad8cf75abf73420cd6ae180bbe4c6352b39e1c0d2e062895c521adf43"
         }
       ],
       "appPermissions": {
