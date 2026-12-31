@@ -23,6 +23,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.31",
+          "buildVersion": "32",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.31：本轮逻辑未改，仅版本号对齐 Runner（改动都在 Runner 侧）。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.31_build32.ipa",
+          "size": 9291261,
+          "minOSVersion": "16.0",
+          "sha256": "a32c92e055121e4d42f9ff09ae8e5dc09d757dce71d692ce3c7bb58864adfc28"
+        },
+        {
           "version": "1.0.30",
           "buildVersion": "31",
           "date": "2026-12-31",
@@ -41,16 +51,6 @@
           "size": 9286560,
           "minOSVersion": "16.0",
           "sha256": "6e9d4b015a21c71bca6878237f6f139f5b40a1a5819b8de9aafd3203c0d4b9dd"
-        },
-        {
-          "version": "1.0.28",
-          "buildVersion": "29",
-          "date": "2026-12-30",
-          "localizedDescription": "1.0.28：修 chat_anchors 在 Marvis 聊天页 mic / send 一直 false 的问题。旧版把树里最大的 bottom（滚动内容坐标，能到 8000~10000）当成屏幕底，截出的 band 自然落在输入行外面。现在屏幕高度改用 app.frame 的真实 pointSize（含 320x480 兼容尺寸兜底），所有证据先过 onScreen 过滤，排除滚动内容坐标和键盘坐标系里的节点；输入行改为按「最低的可见文本输入框」定位，band 取输入框上下 -52 / +60pt，键盘收起（输入框 y≈805）和弹起（y≈398）都能覆盖到，band 结束在输入行下 60pt 以排除键盘自带的 send 键；找不到输入框时才回退屏幕底部 band。返回新增 screen_h / band_top / band_bottom / band_anchor / input_row（底部输入行控件真实的 type、label、id、at、size），键盘工具栏「收起键盘」这类键盘坐标控件不再可能成为证据。主屏仍全 false，page_signature / page_diff / chat_anchors 的 700ms 共用读缓存不变。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.28_build29.ipa",
-          "size": 9285284,
-          "minOSVersion": "16.0",
-          "sha256": "e074b12c7868399d8b834ff8cafa2da5a216ebeabcfca7c11ed58b066d118dde"
         }
       ],
       "appPermissions": {
@@ -68,6 +68,16 @@
       "tintColor": "#12808C",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.31",
+          "buildVersion": "32",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.31：四件一起改。① chat_messages 恒返回 0 条——根因是输入行锚点取反了：消息气泡和输入框都是 TextView，原来取最靠上的那个当输入行，结果锚在第一条消息上、截断线被压到列表顶端，候选池直接空了。改成按最底部那一行定位（和 chat_anchors 同一套逻辑），并按 id 排除输入框，定位失败时退化为全屏扫描，页面上明明有消息就绝不返回空。② 文件卡漏判——文件卡贴在聊天区中部、离输入行很远，band 扫不到，而且 label 是文件名本身不含「文件」二字。改成独立全屏判定：先认 id（file_preview / file_card / attachment），再认关键词，再认文档扩展名，label 非空才算，空会话仍为 false。③ 新增 scroll_until_stable（别名 scroll_until）：朝一个方向滚到画面不动为止，返回滚了几次，替代瞎滑。复用的是 scroll 已有的 moved/at_end 判定。已知限制写在返回里：签名稳定只说明画面不再变化、不等于撞到物理底部，且这个调用会移动屏幕（不改任何数据，滚回同样次数即可复位）。④ 通知图标走现代通道——打包时用 actool 生成真 Assets.car 并写入 CFBundleIconName=AppIcon，同时保留 CFBundleIconFiles 作旧通道兜底；包内 PNG 早在 1.0.30 就验过是舵轮，但通知横幅一直给老 iCTRL 图，指向按「显示名 + bundle id」键控的图标缓存。actool 失败时自动退回旧通道，不会变成空白图标。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.31_build32.ipa",
+          "size": 2330008,
+          "minOSVersion": "16.0",
+          "sha256": "fbb397ff9d3fb71339492f0f5f8fe402c1e5320d63747102f4eb6369f6e17c3c"
+        },
         {
           "version": "1.0.30",
           "buildVersion": "31",
@@ -87,16 +97,6 @@
           "size": 2046916,
           "minOSVersion": "16.0",
           "sha256": "70e822702a23a52fdcec22b5f51ad98100f97c83d4d071c567d679b2d014603e"
-        },
-        {
-          "version": "1.0.28",
-          "buildVersion": "29",
-          "date": "2026-12-30",
-          "localizedDescription": "1.0.28：修 chat_anchors 在 Marvis 聊天页 mic / send 一直 false 的问题。旧版把树里最大的 bottom（滚动内容坐标，能到 8000~10000）当成屏幕底，截出的 band 自然落在输入行外面。现在屏幕高度改用 app.frame 的真实 pointSize（含 320x480 兼容尺寸兜底），所有证据先过 onScreen 过滤，排除滚动内容坐标和键盘坐标系里的节点；输入行改为按「最低的可见文本输入框」定位，band 取输入框上下 -52 / +60pt，键盘收起（输入框 y≈805）和弹起（y≈398）都能覆盖到，band 结束在输入行下 60pt 以排除键盘自带的 send 键；找不到输入框时才回退屏幕底部 band。返回新增 screen_h / band_top / band_bottom / band_anchor / input_row（底部输入行控件真实的 type、label、id、at、size），键盘工具栏「收起键盘」这类键盘坐标控件不再可能成为证据。主屏仍全 false，page_signature / page_diff / chat_anchors 的 700ms 共用读缓存不变。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.28_build29.ipa",
-          "size": 2047130,
-          "minOSVersion": "16.0",
-          "sha256": "6cd18cbe76093602c87ce4120c5b27f5d5ab41d96d43ad8afc34ffb8c9c49d93"
         }
       ],
       "appPermissions": {
@@ -114,6 +114,16 @@
       "tintColor": "#12808C",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.31",
+          "buildVersion": "32",
+          "date": "2026-12-31",
+          "localizedDescription": "1.0.31：本轮未改逻辑，仅版本号对齐。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.31_build32.ipa",
+          "size": 103126,
+          "minOSVersion": "16.0",
+          "sha256": "75f5203027d49f5cbea88ac0a05c1596280d0b1feed5631546eaf2be70370af0"
+        },
         {
           "version": "1.0.30",
           "buildVersion": "31",
@@ -133,16 +143,6 @@
           "size": 103125,
           "minOSVersion": "16.0",
           "sha256": "7157806490e2466da893b56a0bef14052a3598197f83e401f95c9b61260b4175"
-        },
-        {
-          "version": "1.0.28",
-          "buildVersion": "29",
-          "date": "2026-12-30",
-          "localizedDescription": "1.0.28：本轮未改逻辑。",
-          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.28_build29.ipa",
-          "size": 103124,
-          "minOSVersion": "16.0",
-          "sha256": "e7bdfe5be237f3bd83a2d28f86dcab026f205b43f35068dd37296c731d247461"
         }
       ],
       "appPermissions": {
