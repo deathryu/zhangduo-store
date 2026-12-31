@@ -23,6 +23,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.39",
+          "buildVersion": "40",
+          "date": "2027-01-01",
+          "localizedDescription": "1.0.39：版本号与 Runner 对齐，无功能改动。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.39_build40.ipa",
+          "size": 9428170,
+          "minOSVersion": "16.0",
+          "sha256": "d96f424651cee9b88f46feaf8d6262aeb20e2571d21dd64ea75d4820401bb2e9"
+        },
+        {
           "version": "1.0.37",
           "buildVersion": "38",
           "date": "2026-12-31",
@@ -78,6 +88,16 @@
       "tintColor": "#12808C",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.39",
+          "buildVersion": "40",
+          "date": "2027-01-01",
+          "localizedDescription": "1.0.39：退后台判据改回「看系统遮挡信号」——控制手机的自动化授权密码框弹出时不再被立刻挂起，此前一打开就最小化、来不及输密码的问题由此修复。同时去掉按秒数猜的 grace/floor 等待（此前会让再次打开时白等一段）。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.39_build40.ipa",
+          "size": 2348511,
+          "minOSVersion": "13.0",
+          "sha256": "f43ebeb9607a8fc155ecd6bfaac5d303ace90795d77c28b86a63846becb95121"
+        },
         {
           "version": "1.0.38",
           "buildVersion": "39",
@@ -144,6 +164,16 @@
       "tintColor": "#12808C",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.39",
+          "buildVersion": "40",
+          "date": "2027-01-01",
+          "localizedDescription": "1.0.39：版本号对齐，无功能改动。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.39_build40.ipa",
+          "size": 103124,
+          "minOSVersion": "16.0",
+          "sha256": "84c7aaf1061ce15b77a6f297b258114db31b0989ac06e3b79abb0c75da905b05"
+        },
         {
           "version": "1.0.37",
           "buildVersion": "38",
