@@ -23,6 +23,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.40",
+          "buildVersion": "41",
+          "date": "2027-01-01",
+          "localizedDescription": "1.0.40：说明书同步进包——/manual 首页新增「AI 使用红线」第 0 章（R1–R6），App 内打开说明书即可看到。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduo_v1.0.40_build41.ipa",
+          "size": 9441338,
+          "minOSVersion": "16.0",
+          "sha256": "9326672dbb377025739b4ca317dd4ffa1c1122341d4067b67f33252aaae79a2a"
+        },
+        {
           "version": "1.0.39",
           "buildVersion": "40",
           "date": "2027-01-01",
@@ -88,6 +98,16 @@
       "tintColor": "#12808C",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.40",
+          "buildVersion": "41",
+          "date": "2027-01-01",
+          "localizedDescription": "1.0.40：「习惯固化」两批一起上。① /manual 首页加第 0 章 R1–R6 红线；② /manual?format=json 顶层第一项 ai_rules（含 rules_version）与每个方法的 avoid_when/prefer，/whoami 带规则摘要；③ 硬护栏：OCR 返回时元素树里已有同字 → 回 prefer:\"element\" 与命中 ref；滑动前后比屏幕签名、没动回 no_effect:true；连续违规 warning → refused（force / allow_ocr 放行）；④ 新增 elements 轻量接口（visible_only / interactive_only / max:60，只回 ref/type/label/frame）。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/zhangduoUITests-Runner_v1.0.40_build41.ipa",
+          "size": 2376163,
+          "minOSVersion": "13.0",
+          "sha256": "cf79f3a963be841b1b153bfdfcd284ff9fab58c7a91f14fe4e57d88d32548bcc"
+        },
         {
           "version": "1.0.39",
           "buildVersion": "40",
@@ -164,6 +184,16 @@
       "tintColor": "#12808C",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.40",
+          "buildVersion": "41",
+          "date": "2027-01-01",
+          "localizedDescription": "1.0.40：版本号对齐，无功能改动。",
+          "downloadURL": "https://raw.githubusercontent.com/deathryu/zhangduo-store/main/ipa/BrightnessProbe_v1.0.40_build41.ipa",
+          "size": 103125,
+          "minOSVersion": "16.0",
+          "sha256": "e89acda2a83e55de45837902a77dbeb904b6e93940ea55323e145f667110cff6"
+        },
         {
           "version": "1.0.39",
           "buildVersion": "40",
